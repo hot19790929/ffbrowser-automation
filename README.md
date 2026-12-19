@@ -4,7 +4,7 @@
 
 **飞鱼智能指纹浏览器 (FFBrowser)** 是一款专为隐私保护和自动化设计的专业级浏览器平台。本仓库是 FFBrowser 的**智能控制台**（Intelligent Console）和**自动化生态系统**的官方主页，提供 SDK、API 文档和开发者工具。
 
-官网: [https://www.ffbrowser.xyz](https://www.ffbrowser.xyz)
+官网: [https://www.ffbrowser.top](https://www.ffbrowser.top)
 
 ## 🌟 核心功能
 
@@ -29,11 +29,11 @@
 
 以下截图展示了在 **Windows Server 2012 R2** 系统上运行飞鱼浏览器，成功模拟 **Windows 11** 和 **macOS 14.4.1** 并通过主流指纹检测网站的检测。
 
-<kbd><img src="https://download.ffbrowser.xyz/img/2012R2_1.jpg" width="800" /></kbd>
+<kbd><img src="https://download.ffbrowser.top/img/2012R2_1.jpg" width="800" /></kbd>
 
-<kbd><img src="https://download.ffbrowser.xyz/img/2012R2_2.jpg" width="800" /></kbd>
+<kbd><img src="https://download.ffbrowser.top/img/2012R2_2.jpg" width="800" /></kbd>
 
-<kbd><img src="https://download.ffbrowser.xyz/img/2012R2_3.jpg" width="800" /></kbd>
+<kbd><img src="https://download.ffbrowser.top/img/2012R2_3.jpg" width="800" /></kbd>
 
 ## 🚀 架构概览
 
@@ -57,7 +57,7 @@
 
 ## 🛠️ 快速开始
 
-1. **下载并安装飞鱼智能指纹浏览器**: [前往官网下载](https://www.ffbrowser.xyz) (支持 Windows 7+ x64)。
+1. **下载并安装飞鱼智能指纹浏览器**: [前往官网下载](https://www.ffbrowser.top) (支持 Windows 7+ x64)。
 2. **启动服务**: 运行飞鱼智能指纹浏览器，确保本地服务已启动。
 3. **调用 API**: 使用提供的 SDK 或直接调用本地 API 接口控制浏览器。
 
@@ -72,16 +72,15 @@
 - **月付**: 30 元 / 30 天
 - **年付**: 300 元 / 365 天 (优惠 18%)
 - **包含**: 无限窗口数量、无限 API 调用、无限导入导出。
-- **试用**: 新用户免费试用 3 天。
 
 ## 📞 联系我们
 
-- **官网**: https://www.ffbrowser.xyz
-- **邮箱**: mp7788414@outlook.com
+- **官网**: https://www.ffbrowser.top
+- **邮箱**: maxuan@maxuan.com
 - **GitHub**: 提交 Issue 或 PR 参与贡献。
 - **QQ 交流群**: 群号：574418234(飞鱼智能指纹浏览器交流与服务)，或扫码加入
 
-  <img src="https://download.ffbrowser.xyz/img/qcode.jpg" width="300" alt="QQ 交流群" />
+  <img src="https://download.ffbrowser.top/img/qcode.jpg" width="300" alt="QQ 交流群" />
 
 ---
 *注：飞鱼浏览器内核为商业软件，本仓库提供的 SDK 和工具为开源项目。*
