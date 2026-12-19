@@ -4,7 +4,7 @@
 
 **FFBrowser (FlyFish Intelligent Fingerprint Browser)** is a professional-grade browser platform designed for privacy protection and automation. This repository is the official home for FFBrowser's **Intelligent Console** and **Automation Ecosystem**, providing SDKs, API documentation, and developer tools.
 
-Website: [https://www.ffbrowser.xyz](https://www.ffbrowser.xyz)
+Website: [https://www.ffbrowser.top](https://www.ffbrowser.top)
 
 ## 🌟 Core Features
 
@@ -29,11 +29,11 @@ FFBrowser is not just an anti-detection tool, but a powerful automation infrastr
 
 The following screenshots demonstrate FFBrowser running on **Windows Server 2012 R2**, successfully simulating **Windows 11** and **macOS 14.4.1** environments and passing mainstream fingerprint detection sites.
 
-<kbd><img src="https://download.ffbrowser.xyz/img/2012R2_1.jpg" width="800" /></kbd>
+<kbd><img src="https://download.ffbrowser.top/img/2012R2_1.jpg" width="800" /></kbd>
 
-<kbd><img src="https://download.ffbrowser.xyz/img/2012R2_2.jpg" width="800" /></kbd>
+<kbd><img src="https://download.ffbrowser.top/img/2012R2_2.jpg" width="800" /></kbd>
 
-<kbd><img src="https://download.ffbrowser.xyz/img/2012R2_3.jpg" width="800" /></kbd>
+<kbd><img src="https://download.ffbrowser.top/img/2012R2_3.jpg" width="800" /></kbd>
 
 ## 🚀 Architecture Overview
 
@@ -57,7 +57,7 @@ The following screenshots demonstrate FFBrowser running on **Windows Server 2012
 
 ## 🛠️ Quick Start
 
-1. **Download and Install FFBrowser**: [Go to Official Website](https://www.ffbrowser.xyz) (Supports Windows 7+ x64).
+1. **Download and Install FFBrowser**: [Go to Official Website](https://www.ffbrowser.top) (Supports Windows 7+ x64).
 2. **Start Service**: Run FFBrowser and ensure the local service is started.
 3. **Call API**: Use the provided SDKs or directly call the local API interface to control the browser.
 
@@ -76,12 +76,12 @@ FFBrowser offers flexible subscription models:
 
 ## 📞 Contact Us
 
-- **Website**: https://www.ffbrowser.xyz
-- **Email**: mp7788414@outlook.com
+- **Website**: https://www.ffbrowser.top
+- **Email**: maxuan@maxuan.com
 - **GitHub**: Submit Issues or PRs to contribute.
 - **QQ Group**: Group ID: 574418234 (FFBrowser Discussion), or scan code to join
 
-  <img src="https://download.ffbrowser.xyz/img/qcode.jpg" width="300" alt="QQ Group QR Code" />
+  <img src="https://download.ffbrowser.top/img/qcode.jpg" width="300" alt="QQ Group QR Code" />
 
 ---
 *Note: The FFBrowser core is commercial software, while the SDKs and tools provided in this repository are open source.*
